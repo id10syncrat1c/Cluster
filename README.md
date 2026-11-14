@@ -1,3 +1,6 @@
+# Project Status
+Cluster as of 15 November 2026 is archived, which means there will no longer be maintenance. I have decided to scrap this project because there's already better alternatives. peace out ✌️ 
+
 # Cluster — Libra
 
 Libra is the native terminal interface for Cluster, a lightweight personal AI agent runtime. It uses a custom cell-diff renderer with Crossterm input, streams provider output directly into the UI, and keeps conversation history and durable memory separate from the interface.
